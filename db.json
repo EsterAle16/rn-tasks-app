@@ -1,0 +1,28 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Revisar requisitos del proyecto",
+      "completed": true,
+      "createdAt": "2025-08-20T15:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Configurar Expo + TS",
+      "completed": true,
+      "createdAt": "2025-08-21T14:25:00.000Z"
+    },
+    {
+      "id": "9001",
+      "title": "Agregada manual (para refrescar)",
+      "completed": false,
+      "createdAt": "2025-08-29T03:30:00.000Z"
+    },
+    {
+      "id": "5675",
+      "title": "dwedw",
+      "completed": false,
+      "createdAt": "2025-08-29T03:10:18.933Z"
+    }
+  ]
+}
